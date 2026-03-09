@@ -1,0 +1,32 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# renv packages
+renv/library/
+
+# raw datasets
+data/raw/
+
+# targets pipeline objects
+_targets/
+
+# generated objects
+objects/
+
+# analysis outputs
+figures/
+tables/
+logs/
+
+# temporary files
+*.rds
+*.h5
+*.h5ad
+
+# downloads / installers
+*.deb
+
+# system files
+.DS_Store

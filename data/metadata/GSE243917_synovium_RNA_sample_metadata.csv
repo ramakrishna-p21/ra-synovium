@@ -1,0 +1,13 @@
+gsm,sample_title,molecule,tissue,disease,synovial_lymphocytic_inflammation,synovial_lining_hyperplasia,donor,modality
+GSM7798338,S1281_synovium_RNA,nuclear RNA,Synovial tissue,OA,Mild (OA),Mild (OA),BRI-1281,RNA
+GSM7798339,S1385_synovium_RNA,nuclear RNA,Synovial tissue,RA,Moderate (>1 perivascular aggregate + focal interstitial infiltration),1-3 cells Thick (1),BRI-1385,RNA
+GSM7798340,S1387_synovium_RNA,nuclear RNA,Synovial tissue,RA,Moderate (>1 perivascular aggregate + focal interstitial infiltration) (2),3-4 cells Thick (2),BRI-1387,RNA
+GSM7798341,S1389_synovium_RNA,nuclear RNA,Synovial tissue,RA,Moderate (>1 perivascular aggregate + focal interstitial infiltration),1-3 cells Thick (1),BRI-1389,RNA
+GSM7798342,S1586_synovium_RNA,nuclear RNA,Synovial tissue,RA,Moderate (>1 perivascular aggregate + focal interstitial infiltration),1-3 cells Thick (1),BRI-1586,RNA
+GSM7798343,S1588_synovium_RNA,nuclear RNA,Synovial tissue,RA,Moderate (>1 perivascular aggregate + focal interstitial infiltration) (2),3-4 cells Thick (2),BRI-1588,RNA
+GSM7798344,S1590_synovium_RNA,nuclear RNA,Synovial tissue,RA,Moderate (>1 perivascular aggregate + focal interstitial infiltration) (2),> 4 cells Thick (3),BRI-1590,RNA
+GSM7798345,S1592_synovium_RNA,nuclear RNA,Synovial tissue,RA,Band-like (4),3-4 cells Thick (2),BRI-1592,RNA
+GSM7798346,S1594_synovium_RNA,nuclear RNA,Synovial tissue,RA,Moderate (>1 perivascular aggregate + focal interstitial infiltration),1-3 cells Thick (1),BRI-1594,RNA
+GSM7798347,S1607_synovium_RNA,nuclear RNA,Synovial tissue,RA,Band-like (4),1-3 cells Thick (1),BRI-1607,RNA
+GSM7798348,S1609_synovium_RNA,nuclear RNA,Synovial tissue,RA,Moderate (>1 perivascular aggregate + focal interstitial infiltration) (2),3-4 cells Thick (2),BRI-1609,RNA
+GSM7798349,S1611_synovium_RNA,nuclear RNA,Synovial tissue,RA,Marked (both perivascular and widespread interstitial aggregates) (3),3-4 cells Thick (2),BRI-1611,RNA

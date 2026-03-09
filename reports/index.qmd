@@ -1,0 +1,32 @@
+---
+title: "Cell-Type–Specific Inflammatory Programs in Human Rheumatoid Arthritis Synovium"
+subtitle: "A donor-aware single-cell RNA-seq analysis with regulatory validation using matched scATAC-seq"
+format:
+  html:
+    toc: true
+    number-sections: true
+  pdf:
+    toc: true
+    number-sections: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+## Project framing
+
+- Dataset: GSE243917 (10x Multiome snRNA + snATAC; same nuclei)
+- Donors: 12 total (11 RA, 1 OA reference: BRI-1281)
+- Unit of inference: donor (pseudobulk per donor × cell type)
+- Core cell types: fibroblasts (primary), myeloid (secondary)
+- OA is reference only; no powered RA vs OA inference.
+
+## Pipeline status
+
+This report will be populated entirely from `targets` outputs:
+- `objects/`
+- `tables/`
+- `figures/`
+
+(Sections will appear as the pipeline is implemented.)

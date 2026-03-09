@@ -1,0 +1,7 @@
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243917/suppl/GSE243917%5Fmyeloid%5FRNA%5Fprocessed.h5ad.gz
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243917/suppl/GSE243917%5Ffibroblast%5FRNA%5Fprocessed.h5ad.gz
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243917/suppl/GSE243917%5Fendothelial%5FRNA%5Fprocessed.h5ad.gz
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243917/suppl/GSE243917%5FT%5FRNA%5Fprocessed.h5ad.gz
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243917/suppl/GSE243917%5FB%5FRNA%5Fprocessed.h5ad.gz
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243917/suppl/GSE243917%5FATAC%5FALL%5FCT%5Fprocessed.h5ad.gz
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243917/suppl/GSE243917%5FgenesXcells%5FALL%5Fraw.h5ad.gz
